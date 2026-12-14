@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShakerCafe — Меню</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+
+  <header class="header" data-js="menu">
+    <div class="header__container">
+      <a class="logo" href="#top">ShakerCafe</a>
+
+      <nav class="nav" id="main-menu" aria-label="Основная навигация">
+        <a href="#menu" class="nav-btn">МЕНЮ</a>
+        <a href="#details" class="nav-btn">ПОДРОБНЕЕ</a>
+        <a href="#reviews" class="nav-btn">ОТЗЫВЫ</a>
+      </nav>
+
+      <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-menu">
+        Меню
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- "Меню" -->
+    <section class="section section--menu" id="menu">
+      <div class="container">
+        <h1 class="section__title">МЕНЮ</h1>
+
+        <!-- Контейнер табов -->
+        <div class="menu-layout" data-js="tabs">
+
+          <!-- Кнопки слева -->
+          <div class="tabs-nav" role="tablist" aria-label="Категории меню">
+            <button class="tabs-nav__btn is-active" type="button" role="tab" id="tab-cocktails" aria-selected="true" aria-controls="panel-cocktails" data-target="panel-cocktails">Коктейли</button>
+            <button class="tabs-nav__btn" type="button" role="tab" id="tab-coffee" aria-selected="false" aria-controls="panel-coffee" data-target="panel-coffee">Кофе</button>
+            <button class="tabs-nav__btn" type="button" role="tab" id="tab-bakery" aria-selected="false" aria-controls="panel-bakery" data-target="panel-bakery">Выпечка</button>
+          </div>
+
+          <!-- Панели справа -->
+          <div class="tabs-content">
+
+            <!-- Коктейли -->
+            <div class="tabs__panel is-active" id="panel-cocktails" role="tabpanel" aria-labelledby="tab-cocktails">
+              <div class="cocktail-grid">
+                <article class="cocktail-card">
+                  <img src="images/napitok1.png" alt="Шоколадный коктейль" class="cocktail-card__img">
+                  <div class="cocktail-card__content">
+                    <h3 class="cocktail-card__title">Шоколадный коктейль</h3>
+                    <p class="cocktail-card__text">с глубоким какао-вкусом и сливочной сладостью, который дарит уютное ощущение праздника.</p>
+                    <p class="cocktail-card__price">Цена - около 350-450 ₽.</p>
+                  </div>
+                </article>
+                <article class="cocktail-card">
+                  <img src="images/napitok2.png" alt="Клубничный коктейль" class="cocktail-card__img">
+                  <div class="cocktail-card__content">
+                    <h3 class="cocktail-card__title">Клубничный коктейль</h3>
+                    <p class="cocktail-card__text">с натуральной ягодной кислинкой и кусочками клубники, который дарит освежающее летнее настроение.</p>
+                    <p class="cocktail-card__price">Цена - около 350-450 ₽.</p>
+                  </div>
+                </article>
+                <article class="cocktail-card">
+                  <img src="images/napitok3.png" alt="Кастомный коктейль" class="cocktail-card__img">
+                  <div class="cocktail-card__content">
+                    <h3 class="cocktail-card__title">Кастомный коктейль</h3>
+                    <p class="cocktail-card__text">Вы сами выбираете основу, мороженое, сиропы и топпинги, а бариста собирает ваш уникальный напиток.</p>
+                    <p class="cocktail-card__price">Цена - от 500 ₽.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Кофе -->
+            <div class="tabs__panel" id="panel-coffee" role="tabpanel" aria-labelledby="tab-coffee" hidden>
+              <div class="cocktail-grid">
+                <article class="cocktail-card">
+                  <img src="images/cof1.png" alt="Американо" class="cocktail-card__img">
+                  <div class="cocktail-card__content">
+                    <h3 class="cocktail-card__title">Американо</h3>
+                    <p class="cocktail-card__text">классический чёрный кофе с насыщенным вкусом и лёгкой горчинкой, идеально бодрит с утра.</p>
+                    <p class="cocktail-card__price">Цена — около 150-180 ₽.</p>
+                  </div>
+                </article>
+                <article class="cocktail-card">
+                  <img src="images/cof2.png" alt="Латте" class="cocktail-card__img">
+                  <div class="cocktail-card__content">
+                    <h3 class="cocktail-card__title">Латте</h3>
+                    <p class="cocktail-card__text">нежный кофейный напиток с большим количеством молока и мягким сливочным вкусом.</p>
+                    <p class="cocktail-card__price">Цена — около 250-300 ₽.</p>
+                  </div>
+                </article>
+                <article class="cocktail-card">
+                  <img src="images/cof3.png" alt="Капучино" class="cocktail-card__img">
+                  <div class="cocktail-card__content">
+                    <h3 class="cocktail-card__title">Капучино</h3>
+                    <p class="cocktail-card__text">эспрессо с бархатной молочной пенкой и сбалансированным кофейно-сливочным вкусом.</p>
+                    <p class="cocktail-card__price">Цена — около 220-280 ₽.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Выпечка -->
+            <div class="tabs__panel" id="panel-bakery" role="tabpanel" aria-labelledby="tab-bakery" hidden>
+              <div class="cocktail-grid">
+                <article class="cocktail-card">
+                  <img src="images/vip1.png" alt="Круассан" class="cocktail-card__img">
+                  <div class="cocktail-card__content">
+                    <h3 class="cocktail-card__title">Круассан</h3>
+                    <p class="cocktail-card__text">слоёный, с хрустящей корочкой и нежным сливочным вкусом — классика французского завтрака.</p>
+                    <p class="cocktail-card__price">Цена — около 150-200 ₽.</p>
+                  </div>
+                </article>
+                <article class="cocktail-card">
+                  <img src="images/vip2.png" alt="Маффин" class="cocktail-card__img">
+                  <div class="cocktail-card__content">
+                    <h3 class="cocktail-card__title">Маффин</h3>
+                    <p class="cocktail-card__text">мягкий и воздушный, с шоколадом, ягодами или орехами — отличный выбор к кофе.</p>
+                    <p class="cocktail-card__price">Цена — около 120-180 ₽.</p>
+                  </div>
+                </article>
+                <article class="cocktail-card">
+                  <img src="images/vip3.png" alt="Чизкейк" class="cocktail-card__img">
+                  <div class="cocktail-card__content">
+                    <h3 class="cocktail-card__title">Чизкейк</h3>
+                    <p class="cocktail-card__text">нежный сливочный десерт на песочной основе с ягодным или карамельным соусом.</p>
+                    <p class="cocktail-card__price">Цена — около 250-300 ₽.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Подробнее" -->
+    <section class="section section--details" id="details" data-js="accordion">
+      <div class="container">
+        <h2 class="section__title">ПОДРОБНЕЕ</h2>
+        <p class="section__subtitle">Где можно найти наше кафе:</p>
+        <div class="location-grid">
+          <article class="location-card">
+            <span class="location-card__num">01</span>
+            <h3 class="location-card__title">
+              <button class="location-card__button" type="button" data-accordion-button aria-expanded="false">
+                Первое место
+                <span>+</span>
+              </button>
+            </h3>
+            <div class="location-card__content" data-accordion-content hidden>
+              <p>г. Москва, ул. Пушкина, д. 10</p>
+            </div>
+          </article>
+          <article class="location-card">
+            <span class="location-card__num">02</span>
+            <h3 class="location-card__title">
+              <button class="location-card__button" type="button" data-accordion-button aria-expanded="false">
+                Второе место
+                <span>+</span>
+              </button>
+            </h3>
+            <div class="location-card__content" data-accordion-content hidden>
+              <p>г. Москва, пр. Ленина, д. 25</p>
+            </div>
+          </article>
+          <article class="location-card">
+            <span class="location-card__num">03</span>
+            <h3 class="location-card__title">
+              <button class="location-card__button" type="button" data-accordion-button aria-expanded="false">
+                Третье место
+                <span>+</span>
+              </button>
+            </h3>
+            <div class="location-card__content" data-accordion-content hidden>
+              <p>г. Москва, ул. Гагарина, д. 5</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Отзывы" -->
+    <section class="section section--reviews" id="reviews">
+      <div class="container">
+        <h2 class="section__title">ОТЗЫВЫ</h2>
+        <div class="review-slider" data-slider>
+          <div class="review-slider__track">
+            <article class="review-card" data-slide>
+              <span class="review-card__num">01</span>
+              <h3 class="review-card__title">Мария, 24 года</h3>
+              <p class="review-card__text">«Клубничный коктейль чудесен! Очень нежный, чувствуется натуральная ягода. Атмосфера в кафе уютная, обязательно вернусь ещё!»</p>
+              <img src="images/napitok2.png" alt="Клубничный коктейль" class="review-card__img">
+            </article>
+            <article class="review-card" data-slide hidden>
+              <span class="review-card__num">02</span>
+              <h3 class="review-card__title">Куплинов, 38 лет</h3>
+              <p class="review-card__text">«Я не смог выйти из кафе, но коктейль прикольный.»</p>
+              <img src="images/napitok1.png" alt="Шоколадный коктейль" class="review-card__img">
+            </article>
+            <article class="review-card" data-slide hidden>
+              <span class="review-card__num">03</span>
+              <h3 class="review-card__title">Алексей, 31 год</h3>
+              <p class="review-card__text">«Кастомный коктейль - класс. Баристе респект!»</p>
+              <img src="images/napitok3.png" alt="Кастомный коктейль" class="review-card__img">
+            </article>
+          </div>
+          <div class="review-slider__controls">
+            <button type="button" data-slider-prev aria-label="Предыдущий отзыв">←</button>
+            <span data-slider-counter>1 / 3</span>
+            <button type="button" data-slider-next aria-label="Следующий отзыв">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- "Бронирование" -->
+    <section class="section section--booking" id="booking">
+      <div class="container">
+        <h2 class="section__title">ЗАБРОНИРОВАТЬ СТОЛИК</h2>
+        <p class="section__subtitle">Оставьте заявку — мы перезвоним</p>
+        <button class="button button--accent" type="button" data-modal-open>
+          Забронировать
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <dialog class="modal" data-modal aria-labelledby="modal-title">
+    <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+    <h2 id="modal-title">Бронирование столика</h2>
+    <form class="form" data-form novalidate>
+      <label class="form__field">
+        Имя
+        <input name="name" autocomplete="name" required>
+      </label>
+      <label class="form__field">
+        Телефон
+        <input name="phone" type="tel" autocomplete="tel" required>
+      </label>
+      <label class="form__checkbox">
+        <input name="agreement" type="checkbox">
+        Я согласен на учебную обработку введённых данных
+      </label>
+      <button class="button button--accent" type="submit">Отправить</button>
+      <p class="form__message" data-form-message aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="footer__info">
+        <a class="logo" href="#top">ShakerCafe</a>
+        <p class="footer__legal">© 2026 ShakerCafe. Все права защищены. <a href="#">Политика конфиденциальности</a></p>
+      </div>
+      <div class="footer__contacts">
+        <p>Контакты:</p>
+        <p>Телефон: <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+        <p>Адрес: г. Москва, ул. Пушкина, д. 10</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
